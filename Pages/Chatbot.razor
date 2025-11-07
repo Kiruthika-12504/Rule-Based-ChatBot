@@ -1,0 +1,30 @@
+﻿@page "/"
+@inherits ChatbotBase
+
+<h3>💬 Rule-Based Guided Chatbot</h3>
+
+<div style="border: 1px solid #ccc; padding: 12px; height: 300px; overflow-y: auto;">
+    @foreach (var message in Messages)
+    {
+        <div><strong>@message.Sender:</strong> @message.Text</div>
+    }
+</div>
+
+@if (CurrentOptions.Any())
+{
+    <div style="margin-top: 16px;">
+        <strong>Choose a question:</strong><br />
+        @foreach (var option in CurrentOptions)
+        {
+            <button style="margin: 4px;" @onclick="() => SelectOption(option)">
+                @option.Question
+            </button>
+        }
+    </div>
+}
+else
+{
+    <div style="margin-top: 10px;">
+        <em>No more questions. You can refresh to start over.</em>
+    </div>
+}

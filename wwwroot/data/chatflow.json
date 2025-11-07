@@ -1,0 +1,142 @@
+{
+  "Question": "Start",
+  "Answer": "Hi! How can I help you today?",
+  "NextOptions": [
+    {
+      "Question": "who is PM of India?",
+      "Answer": "vayasu enna aahguthu",
+      "NextOptions": [
+        {
+          "Question": "Is Blazor open-source?",
+          "Answer": "Yes, Blazor is open-source.",
+          "NextOptions": [
+            {
+              "Question": "What license does it use?",
+              "Answer": "It uses the MIT license."
+            },
+            {
+              "Question": "Where is the source code hosted?",
+              "Answer": "It\u2019s hosted on GitHub under the dotnet organization."
+            }
+          ]
+        },
+        {
+          "Question": "Does Blazor use WebAssembly?",
+          "Answer": "Yes, Blazor WebAssembly runs C# in the browser.",
+          "NextOptions": [
+            {
+              "Question": "Is it fast?",
+              "Answer": "It's reasonably fast, though performance depends on the app size."
+            },
+            {
+              "Question": "Can it access browser APIs?",
+              "Answer": "Yes, via JavaScript interop."
+            }
+          ]
+        },
+        {
+          "Question": "Is Blazor only for web?",
+          "Answer": "Primarily yes, but it's part of a bigger .NET ecosystem.",
+          "NextOptions": [
+            {
+              "Question": "What about Blazor Hybrid?",
+              "Answer": "Blazor Hybrid lets you run Blazor inside native apps."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Question": "What is .NET?",
+      "Answer": ".NET is a developer platform for building apps.",
+      "NextOptions": [
+        {
+          "Question": "Is it free?",
+          "Answer": "Yes, it\u2019s free and open-source.",
+          "NextOptions": [
+            {
+              "Question": "Since when is it open-source?",
+              "Answer": "Since the introduction of .NET Core."
+            }
+          ]
+        },
+        {
+          "Question": "What languages does .NET support?",
+          "Answer": ".NET supports C#, F#, and VB.NET.",
+          "NextOptions": [
+            {
+              "Question": "Which is most popular?",
+              "Answer": "C# is the most widely used among them."
+            },
+            {
+              "Question": "What is F# used for?",
+              "Answer": "F# is great for functional programming tasks."
+            }
+          ]
+        },
+        {
+          "Question": "Is .NET cross-platform?",
+          "Answer": "Yes, it works on Windows, macOS, and Linux."
+        }
+      ]
+    },
+    {
+      "Question": "Can you help with C#?",
+      "Answer": "Yes, I can answer questions about C# language features.",
+      "NextOptions": [
+        {
+          "Question": "What is a class in C#?",
+          "Answer": "A class is a blueprint for creating objects.",
+          "NextOptions": [
+            {
+              "Question": "Can it have multiple constructors?",
+              "Answer": "Yes, via constructor overloading."
+            }
+          ]
+        },
+        {
+          "Question": "What is an interface?",
+          "Answer": "An interface defines a contract that classes can implement.",
+          "NextOptions": [
+            {
+              "Question": "Can interfaces have implementations?",
+              "Answer": "Yes, from C# 8.0 onward, they can have default implementations."
+            }
+          ]
+        },
+        {
+          "Question": "What is LINQ?",
+          "Answer": "LINQ is a way to query data in C#.",
+          "NextOptions": [
+            {
+              "Question": "Can it be used with SQL?",
+              "Answer": "Yes, via LINQ to SQL or Entity Framework."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Question": "What is ASP.NET Core?",
+      "Answer": "ASP.NET Core is a web framework for building modern web apps.",
+      "NextOptions": [
+        {
+          "Question": "Is it different from ASP.NET?",
+          "Answer": "Yes, it\u2019s a complete rewrite and cross-platform."
+        },
+        {
+          "Question": "Can it host Web APIs?",
+          "Answer": "Yes, it\u2019s ideal for RESTful APIs."
+        },
+        {
+          "Question": "Does it support SignalR?",
+          "Answer": "Yes, for real-time web functionality."
+        }
+      ]
+    },
+    {
+      "Question": "Exit",
+      "Answer": "Thanks for chatting! See you again later."
+    }
+  ]
+}
